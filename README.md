@@ -79,11 +79,6 @@ To reproduce the analysis, put `03-total-export-2019-2022.csv` in the same folde
 - **Regional shift:** the GCC share of exports fell from 45% to 38%, because most aluminium is sold outside the region.
 - **Growing products:** outside aluminium, the largest gains came from iron ore (BD 516M), aircraft engine parts (BD 122M), processed cheese (BD 109M) and urea (BD 96M).
 
-![Aluminium vs all other goods](images/aluminium_vs_other_goods.png)
-
-![First vs second half of 2022](images/first_vs_second_half_2022.png)
-
-![Growth by commodity group](images/growth_by_commodity_group.png)
 
 ## Business Recommendations
 | Recommendation | Based on |
