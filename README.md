@@ -25,10 +25,7 @@ We recommend scaling the fastest-growing products outside aluminium, monitoring 
 |---|---|
 | `README.md` | Project summary (this file) |
 | `Bahrain_Exports_Analysis_Project.ipynb` | Data collection, cleaning, analysis, conclusions and recommendations |
-| `03-total-export-2019-2022.csv` | Original data from the Bahrain Open Data Portal |
-| `exports_clean.csv` | Cleaned data, created by the notebook |
-| `Bahrain_Exports__Aluminium_Reliance_2020_2022.pdf` | Presentation slides |
-| `images/` | Key charts used in this README |
+| `Bahrain_Exports_Project.pdf` | Presentation slides |
 
 To reproduce the analysis, put `03-total-export-2019-2022.csv` in the same folder as the notebook and run all cells.
 
